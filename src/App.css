@@ -1,0 +1,193 @@
+header{
+
+    display: flex;
+    justify-content: center;
+    text-align:center;    
+     background-color: #BBDCE5;
+     align-items: center;
+       border-radius: 20px;
+       margin-bottom: 60px;
+
+       font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+header>h1{
+   background-color: #BBDCE5;
+  font-size: 30px;
+}
+header>img{
+  background-color:  #BBDCE5;
+}
+
+.source{
+   display: flex;
+
+   justify-content: center;
+   align-items: center;
+
+
+
+}
+#main{
+  display: grid;
+text-align: center;
+justify-content: center;
+align-items: center;
+}
+
+.source>img{
+
+          width: 90px;
+}
+.source>select{
+  width: 200px;
+  height: 40px;
+
+  border-radius: 10px;
+  background-color: #51d3f756;
+
+    font-size: 15px;
+
+}
+
+
+
+
+.desti{
+   display: flex;
+
+   justify-content: center;
+   align-items: center;
+
+   column-gap: 15px;
+
+}
+
+.desti>img{
+
+          width: 65px;
+}
+.desti>select{
+  width: 200px;
+  height: 40px;
+  
+  border-radius: 10px;
+  background-color: #51d3f756;
+
+    font-size: 15px;
+
+}
+select>option{
+      background-color: rgba(134, 198, 255, 0.482);
+
+      text-align: left;
+      color: rgb(50, 1, 83);
+      font-size: 15px;
+      
+    
+}  
+
+
+
+
+#main>h2{
+
+
+  text-align: center;
+
+
+  background: linear-gradient(rgb(239, 75, 75),rgb(55, 55, 236));
+  color: transparent;
+  background-clip: text;
+
+
+}
+#date{
+  margin-top: 20px;
+ /* margin-left: 40px; */
+  width: 200px;
+  font-size: 20px;
+  /* padding-left: 50px; */
+  height: 40px;
+    background-color: rgb(195, 237, 247);
+  border-radius: 10px;
+  
+
+
+}
+#dateDiv{
+  
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  column-gap: 19px;
+}
+td>input{
+   
+       width: 200px;
+       height: 30px;
+       padding-left: 5px;
+       padding-right: 5px;
+       background-color: rgb(178, 255, 238);
+       border-radius: 30px;
+       font-size: 15px;
+
+}
+
+
+#dateDiv>img{
+      margin-top:10px
+
+}
+thead>h3{
+      
+  background: linear-gradient(rgb(28, 28, 28),rgb(232, 199, 199));
+   color: transparent;
+   background-clip: text;
+
+}
+table{
+
+  margin-top: 30px;
+  display: grid;
+  justify-content: center;
+  background-clip: text;
+  align-items: center;
+
+}
+#pDetails{
+  display: flex;
+  justify-content: center;
+  justify-items: center;
+
+
+}
+
+button{
+
+  margin-top: 10px;
+  border: 1px solid black;
+        border-radius: 4px;
+        background-color: rgb(238, 148, 148);
+       width: fit-content;
+       padding: 3px;
+
+       height: 30px;
+       margin-left: 30%;
+       margin-bottom: 20px;
+       cursor: pointer;
+        box-shadow: 3px 3px 3px rgb(64, 64, 64);
+         
+      
+      }
+
+
+
+@media (max-width:528px){
+    header>h1{
+         font-size: 25px
+    }
+     header>img{
+         width:  170px;
+    }
+}
